@@ -1,0 +1,39 @@
+{
+    "parent": "minecraft:adventure/root",
+    "criteria": {
+        "is_salt_cave": {
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:location_check",
+                        "predicate": {
+                            "biome": "galosphere:pink_salt_caves"
+                        }
+                    }
+                ]
+            },
+            "trigger": "minecraft:location"
+        }
+    },
+    "display": {
+        "announce_to_chat": true,
+        "description": {
+            "translate": "Find a Pink Salt Cave"
+        },
+        "frame": "task",
+        "hidden": false,
+        "icon": {
+            "item": "galosphere:pink_salt_shard"
+        },
+        "show_toast": true,
+        "title": {
+            "translate": "Down Here, Salt is a Way of Life"
+        }
+    },
+    "requirements": [
+        [
+            "is_salt_cave"
+        ]
+    ],
+    "sends_telemetry_event": true
+}

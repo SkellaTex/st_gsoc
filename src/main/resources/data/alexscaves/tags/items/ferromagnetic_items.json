@@ -1,0 +1,17 @@
+{
+    "__comment": "all items pulled or pushed by magnets.",
+    "values": [
+        "spelunkery:raw_iron_nugget",
+        "spelunkery:raw_magnetite_nugget",
+        "spelunkery:raw_magnetite",
+        "spelunkery:raw_magnetite_block",
+        "spelunkery:magnetic_compass",
+        "spelunkery:item_magnet",
+        "spelunkery:echo_fork",
+        "oreganized:shrapnel_bomb_minecart",
+        "spelunkery:basalt_pebble",
+        "spelunkery:smooth_basalt_diamond_ore",
+        "spelunkery:wooden_sluice",
+        "spelunkery:stone_sluice"
+    ]
+}

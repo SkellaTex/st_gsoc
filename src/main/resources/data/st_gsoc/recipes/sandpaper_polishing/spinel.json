@@ -1,0 +1,19 @@
+{
+  "conditions": [
+    {
+      "modid": "caverns_and_chasms",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "item": "st_gsoc:rough_spinel"
+    }
+  ],
+  "results": [
+    {
+      "item": "caverns_and_chasms:spinel"
+    }
+  ]
+}

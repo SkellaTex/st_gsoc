@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "modid": "caverns_and_chasms",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "gsoc_patch:diorite_spinel_ore"
+    }
+  ],
+  "processingTime": 300,
+  "results": [
+    {
+      "count": 2,
+      "item": "gsoc_patch:rough_spinel"
+    },
+    {
+      "chance": 0.75,
+      "item": "gsoc_patch:rough_spinel"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "item": "minecraft:diorite"
+    }
+  ]
+}

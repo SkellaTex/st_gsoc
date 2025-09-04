@@ -1,0 +1,37 @@
+{
+    "display": {
+        "icon": {
+            "item": "galosphere:preserved_template"
+        },
+        "title": {
+            "translate": "Ancient Knowledge"
+        },
+        "description": {
+            "translate": "Obtain a Preserved Template, which can be used to retain any item on death or to create a unique weapon..."
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "galosphere:adventure/summon_berserker",
+    "criteria": {
+        "item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "galosphere:preserved_template"
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "item"
+        ]
+    ]
+}

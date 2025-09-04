@@ -1,0 +1,15 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "caverns_and_chasms"
+    }
+  ],
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "st_gsoc:ore_spinel",
+    "st_gsoc:ore_spinel_buried"
+    ],
+  "step": "underground_ores"
+}

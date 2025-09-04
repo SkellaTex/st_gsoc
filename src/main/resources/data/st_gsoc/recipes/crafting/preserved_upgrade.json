@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": {
+            "item": "minecraft:diamond"
+        },
+        "C": {
+            "item": "galosphere:pink_salt_shard"
+        },
+        "S": {
+            "item": "galosphere:preserved_template"
+        }
+    },
+    "pattern": [
+        "#S#",
+        "#C#",
+        "###"
+    ],
+    "result": {
+        "count": 2,
+        "item": "galosphere:preserved_template"
+    },
+    "show_notification": true
+}

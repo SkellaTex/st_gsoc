@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "st_gsoc:block/rough_spinel_block"
+    }
+  }
+}

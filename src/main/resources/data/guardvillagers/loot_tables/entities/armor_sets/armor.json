@@ -1,0 +1,68 @@
+{
+    "type": "guardvillagers:slot",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "galosphere:sterling_chestplate"
+                }
+            ],
+            "functions": [
+                {
+                    "function": "guardvillagers:slot",
+                    "slot": "chest"
+                }
+            ],
+            "conditions": [
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 1
+                }
+            ]
+        },
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "galosphere:sterling_leggings"
+                }
+            ],
+            "functions": [
+                {
+                    "function": "guardvillagers:slot",
+                    "slot": "legs"
+                }
+            ],
+            "conditions": [
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 1
+                }
+            ]
+        },
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "galosphere:sterling_boots"
+                }
+            ],
+            "functions": [
+                {
+                    "function": "guardvillagers:slot",
+                    "slot": "feet"
+                }
+            ],
+            "conditions": [
+                {
+                    "condition": "minecraft:random_chance",
+                    "chance": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "display": {
+        "icon": {
+            "item": "spelunkery:salt"
+        },
+        "title": {
+            "translate": "Salty!"
+        },
+        "description": {
+            "translate": "Obtain Salt by grinding Pink Salt Shards on a Grindstone"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "galosphere:adventure/find_pink_salt_caves",
+    "criteria": {
+        "item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "spelunkery:salt"
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "item"
+        ]
+    ]
+}

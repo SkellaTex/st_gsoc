@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        {
+            "item": "minecraft:rotten_flesh"
+        },
+        {
+            "item": "spelunkery:salt"
+        }
+    ],
+    "result": {
+        "item": "galosphere:salted_jerky"
+    },
+    "show_notification": true
+}

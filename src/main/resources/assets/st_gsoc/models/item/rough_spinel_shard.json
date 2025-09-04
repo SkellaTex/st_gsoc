@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "st_gsoc:item/rough_spinel_shard"
+  }
+}

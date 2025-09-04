@@ -1,0 +1,9 @@
+{
+  "values": [
+    "st_gsoc:rough_spinel_block",
+    "st_gsoc:andesite_spinel_ore",
+    "st_gsoc:diorite_spinel_ore",
+    "st_gsoc:granite_spinel_ore",
+    "st_gsoc:tuff_spinel_ore"
+  ]
+}
