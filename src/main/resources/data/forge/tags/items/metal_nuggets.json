@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "spelunkery:raw_silver_nugget",
+    "spelunkery:raw_lead_nugget",
+    "spelunkery:raw_zinc_nugget"
+  ]
+}

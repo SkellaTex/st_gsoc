@@ -7,7 +7,7 @@ logoBlur=false
 [[mods]]
 modId="st_gsoc"
 displayName="GSOC Compat"
-version="2.5"
+version="2.7"
 description='''
 Galosphere/Spelunkery/Oreganized Compatibility patch
 '''
