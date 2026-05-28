@@ -1,0 +1,10 @@
+{
+  "values": [
+    "galosphere:palladium_ore",
+    "galosphere:deepslate_palladium_ore",
+    "st_gsoc:andesite_palladium_ore",
+    "st_gsoc:diorite_palladium_ore",
+    "st_gsoc:granite_palladium_ore",
+    "st_gsoc:tuff_palladium_ore"
+  ]
+}

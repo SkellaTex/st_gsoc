@@ -1,0 +1,29 @@
+{
+  "parent": "galosphere:adventure/questful",
+  "display": {
+    "icon": {
+      "item": "minecraft:brush"
+    },
+    "title": {
+      "translate": "advancements.galosphere.rebrushing.title"
+    },
+    "description": {
+      "translate": "advancements.galosphere.rebrushing.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "rebrushing": {
+      "trigger": "galosphere:rebrushing",
+      "conditions": {}
+    }
+  },
+  "requirements": [
+    [
+      "rebrushing"
+    ]
+  ]
+}

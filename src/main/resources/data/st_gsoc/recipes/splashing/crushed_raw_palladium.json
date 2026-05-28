@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    {
+      "modid": "galosphere",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "st_gsoc:crushed_raw_palladium"
+    }
+  ],
+  "results": [
+    {
+      "count": 9,
+      "item": "galosphere:palladium_nugget"
+    }
+  ]
+}

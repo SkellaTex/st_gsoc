@@ -7,7 +7,7 @@ logoBlur=false
 [[mods]]
 modId="st_gsoc"
 displayName="GSOC Compat"
-version="2.7"
+version="2.8"
 description='''
 Galosphere/Spelunkery/Oreganized Compatibility patch
 '''
@@ -20,7 +20,7 @@ side="BOTH"
 
 [[dependencies.st_gsoc]]
 modId="galosphere"
-mandatory=true
+mandatory=false
 versionRange="*"
 ordering="AFTER"
 side="BOTH"

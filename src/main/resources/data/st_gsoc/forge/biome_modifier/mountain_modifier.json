@@ -1,0 +1,15 @@
+{
+    "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "galosphere"
+    }
+  ],
+  "type": "forge:remove_features",
+  "biomes": "#spelunkery:has_salt_noise",
+  "features": [
+    "spelunkery:noise_salt",
+    "spelunkery:rock_salt"
+  ],
+  "step": "raw_generation"
+}

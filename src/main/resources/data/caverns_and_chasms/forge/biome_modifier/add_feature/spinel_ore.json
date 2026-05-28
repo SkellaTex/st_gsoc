@@ -1,9 +1,3 @@
 {
-  "forge:conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "caverns_and_chasms"
-    }
-  ],
   "type": "forge:none"
 }

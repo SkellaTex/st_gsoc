@@ -4,6 +4,10 @@
     "st_gsoc:andesite_spinel_ore",
     "st_gsoc:diorite_spinel_ore",
     "st_gsoc:granite_spinel_ore",
-    "st_gsoc:tuff_spinel_ore"
+    "st_gsoc:tuff_spinel_ore",
+    "st_gsoc:andesite_palladium_ore",
+    "st_gsoc:diorite_palladium_ore",
+    "st_gsoc:granite_palladium_ore",
+    "st_gsoc:tuff_palladium_ore"
   ]
 }

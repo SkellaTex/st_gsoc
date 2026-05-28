@@ -1,7 +1,32 @@
 {
   "conditions": [
     {
-      "type": "forge:false"
+      "modid": "create",
+      "type": "forge:mod_loaded"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "modid": "galosphere",
+        "type": "forge:mod_loaded"
+      }
     }
-  ]
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "spelunkery:salt"
+    },
+    {
+      "fluid": "minecraft:water",
+      "nbt": {},
+      "amount": 144
+    }
+  ],
+  "results": [
+    {
+      "item": "spelunkery:rock_salt"
+    }
+  ],
+  "heatRequirement": "heated"
 }

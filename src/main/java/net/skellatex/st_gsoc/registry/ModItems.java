@@ -17,6 +17,12 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> SPINEL_SHARD = ITEMS.register("spinel_shard",
             () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> RAW_TIN_NUGGET = ITEMS.register("raw_tin_nugget",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> RAW_PALLADIUM_NUGGET = ITEMS.register("raw_palladium_nugget",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> CRUSHED_RAW_PALLADIUM = ITEMS.register("crushed_raw_palladium",
+            () -> new Item(new Item.Properties()));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

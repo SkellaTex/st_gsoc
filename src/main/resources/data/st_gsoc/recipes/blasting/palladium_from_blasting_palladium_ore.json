@@ -1,0 +1,16 @@
+{
+  "conditions": [
+    {
+      "modid": "galosphere",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "ingredient": {
+    "tag": "st_gsoc:palladium_ores"
+  },
+  "result": "galosphere:palladium_ingot"
+}

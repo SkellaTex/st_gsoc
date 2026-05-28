@@ -1,10 +1,24 @@
 {
-  "block.st_gsoc.tuff_spinel_ore": "Tuff Spinel Ore",
-  "block.st_gsoc.diorite_spinel_ore": "Diorite Spinel Ore",
-  "item.st_gsoc.rough_spinel_shard": "Rough Spinel Shard",
   "block.st_gsoc.andesite_spinel_ore": "Andesite Spinel Ore",
+  "block.st_gsoc.diorite_spinel_ore": "Diorite Spinel Ore",
+  "block.st_gsoc.granite_spinel_ore": "Granite Spinel Ore",
+  "block.st_gsoc.tuff_spinel_ore": "Tuff Spinel Ore",
+  "item.st_gsoc.rough_spinel_shard": "Rough Spinel Shard",
   "item.st_gsoc.rough_spinel": "Rough Spinel",
   "item.st_gsoc.spinel_shard": "Spinel Shard",
   "block.st_gsoc.rough_spinel_block": "Rough Spinel Block",
-  "block.st_gsoc.granite_spinel_ore": "Granite Spinel Ore"
+
+  "block.st_gsoc.andesite_tin_ore": "Andesite Tin Ore",
+  "block.st_gsoc.diorite_tin_ore": "Diorite Tin Ore",
+  "block.st_gsoc.granite_tin_ore": "Granite Tin Ore",
+  "block.st_gsoc.tuff_tin_ore": "Tuff Tin Ore",
+  "item.st_gsoc.raw_tin_nugget": "Raw Tin Nugget",
+
+  "block.st_gsoc.andesite_palladium_ore": "Andesite Palladium Ore",
+  "block.st_gsoc.diorite_palladium_ore": "Diorite Palladium Ore",
+  "block.st_gsoc.granite_palladium_ore": "Granite Palladium Ore",
+  "block.st_gsoc.tuff_palladium_ore": "Tuff Palladium Ore",
+  "item.st_gsoc.raw_palladium_nugget": "Raw Palladium Nugget",
+
+  "item.st_gsoc.crushed_raw_palladium": "Crushed Raw Palladium"
 }

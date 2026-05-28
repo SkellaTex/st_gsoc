@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "modid": "galosphere",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "E": {
+      "item": "st_gsoc:raw_palladium_nugget"
+    }
+  },
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "result": {
+    "item": "galosphere:raw_palladium"
+  },
+  "show_notification": true
+}

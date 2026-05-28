@@ -32,6 +32,29 @@ public class ModBlocks {
     public static final RegistryObject<Block> TUFF_SPINEL_ORE = registerBlock("tuff_spinel_ore",
             () -> new DropExperienceBlock(BlockBehaviour.Properties.copy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(SoundType.TUFF), UniformInt.of(2, 5)));
 
+    public static final RegistryObject<Block> ANDESITE_TIN_ORE = registerBlock("andesite_tin_ore",
+                () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<Block> DIORITE_TIN_ORE = registerBlock("diorite_tin_ore",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<Block> GRANITE_TIN_ORE = registerBlock("granite_tin_ore",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<Block> TUFF_TIN_ORE = registerBlock("tuff_tin_ore",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(SoundType.TUFF)));
+
+    public static final RegistryObject<Block> ANDESITE_PALLADIUM_ORE = registerBlock("andesite_palladium_ore",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<Block> DIORITE_PALLADIUM_ORE = registerBlock("diorite_palladium_ore",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<Block> GRANITE_PALLADIUM_ORE = registerBlock("granite_palladium_ore",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<Block> TUFF_PALLADIUM_ORE = registerBlock("tuff_palladium_ore",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(SoundType.TUFF)));
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "galosphere:raw_palladium_block"
+  },
+  "result": "galosphere:palladium_block",
+  "experience": 6.3,
+  "cookingtime": 900,
+  "conditions": [
+    {
+      "modid": "quark",
+      "type": "forge:mod_loaded"
+    },
+    {
+      "modid": "galosphere",
+      "type": "forge:mod_loaded"
+    },
+    {
+      "type": "quark:flag",
+      "flag": "smelt_ore_blocks"
+    }
+  ]
+}

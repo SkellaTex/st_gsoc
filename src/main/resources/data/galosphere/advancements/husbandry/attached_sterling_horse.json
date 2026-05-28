@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:husbandry/tame_an_animal",
+  "display": {
+    "icon": {
+      "item": "galosphere:sterling_horse_armor"
+    },
+    "title": {
+      "translate": "advancements.galosphere.attached_sterling_horse.title"
+    },
+    "description": {
+      "translate": "advancements.galosphere.attached_sterling_horse.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "attached_sterling_horse": {
+      "trigger": "galosphere:attach_sterling_horse",
+      "conditions": {}
+    }
+  },
+  "requirements": [
+    [
+      "attached_sterling_horse"
+    ]
+  ]
+}

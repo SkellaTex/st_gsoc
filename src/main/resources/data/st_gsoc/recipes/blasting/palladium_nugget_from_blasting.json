@@ -1,0 +1,15 @@
+{
+  "conditions": [
+    {
+      "modid": "galosphere",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "minecraft:blasting",
+  "cookingtime": 12,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "st_gsoc:raw_palladium_nugget"
+  },
+  "result": "galosphere:palladium_nugget"
+}

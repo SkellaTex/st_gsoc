@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 12,
+    "targets": [
+      {
+        "state": {
+          "Name": "galosphere:palladium_ore"
+        },
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:stone"
+          }
+        }
+      },
+      {
+        "state": {
+          "Name": "st_gsoc:andesite_palladium_ore"
+        },
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:andesite"
+          }
+        }
+      },
+      {
+        "state": {
+          "Name": "st_gsoc:diorite_palladium_ore"
+        },
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:diorite"
+          }
+        }
+      },
+      {
+        "state": {
+          "Name": "st_gsoc:granite_palladium_ore"
+        },
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:granite"
+          }
+        }
+      },
+      {
+        "state": {
+          "Name": "st_gsoc:tuff_palladium_ore"
+        },
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:tuff"
+          }
+        }
+      },
+      {
+        "state": {
+          "Name": "galosphere:deepslate_palladium_ore"
+        },
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "minecraft:deepslate"
+          }
+        }
+      }
+    ]
+  }
+}

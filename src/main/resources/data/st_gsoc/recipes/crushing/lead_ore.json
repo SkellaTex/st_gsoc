@@ -5,7 +5,7 @@
       "item": "oreganized:lead_ore"
     }
   ],
-  "processingTime": 400,
+  "processingTime": 250,
   "results": [
     {
       "item": "create:crushed_raw_lead"

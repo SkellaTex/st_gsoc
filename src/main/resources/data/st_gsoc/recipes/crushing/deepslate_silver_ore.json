@@ -5,14 +5,14 @@
       "item": "oreganized:deepslate_silver_ore"
     }
   ],
-  "processingTime": 400,
+  "processingTime": 350,
   "results": [
     {
       "count": 2,
       "item": "create:crushed_raw_silver"
     },
     {
-      "chance": 0.75,
+      "chance": 0.25,
       "item": "create:crushed_raw_silver"
     },
     {

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "st_gsoc:block/diorite_tin_ore"
+  }
+}

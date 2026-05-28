@@ -1,0 +1,29 @@
+{
+  "parent": "galosphere:adventure/find_forgotten_ruins",
+  "display": {
+    "icon": {
+      "item": "galosphere:mining_pouch"
+    },
+    "title": {
+      "translate": "advancements.galosphere.questful.title"
+    },
+    "description": {
+      "translate": "advancements.galosphere.questful.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "questful": {
+      "trigger": "galosphere:questful",
+      "conditions": {}
+    }
+  },
+  "requirements": [
+    [
+      "questful"
+    ]
+  ]
+}

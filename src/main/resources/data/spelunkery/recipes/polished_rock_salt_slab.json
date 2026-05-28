@@ -1,7 +1,24 @@
 {
   "conditions": [
     {
-      "type": "forge:false"
+      "type": "forge:not",
+      "value": {
+        "modid": "galosphere",
+        "type": "forge:mod_loaded"
+      }
     }
-  ]
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "spelunkery:polished_rock_salt"
+    }
+  },
+  "result": {
+    "item": "spelunkery:polished_rock_salt_slab",
+    "count": 6
+  }
 }

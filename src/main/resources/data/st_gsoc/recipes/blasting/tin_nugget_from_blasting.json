@@ -1,0 +1,15 @@
+{
+  "conditions": [
+    {
+      "modid": "caverns_and_chasms",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "minecraft:blasting",
+  "cookingtime": 12,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "st_gsoc:raw_tin_nugget"
+  },
+  "result": "caverns_and_chasms:tin_nugget"
+}

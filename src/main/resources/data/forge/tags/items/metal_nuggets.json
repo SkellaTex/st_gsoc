@@ -3,6 +3,8 @@
   "values": [
     "spelunkery:raw_silver_nugget",
     "spelunkery:raw_lead_nugget",
-    "spelunkery:raw_zinc_nugget"
+    "spelunkery:raw_zinc_nugget",
+    "st_gsoc:raw_tin_nugget",
+    "st_gsoc:raw_palladium_nugget"
   ]
 }

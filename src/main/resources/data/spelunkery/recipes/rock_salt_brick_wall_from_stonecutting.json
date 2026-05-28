@@ -1,7 +1,17 @@
 {
   "conditions": [
     {
-      "type": "forge:false"
+      "type": "forge:not",
+      "value": {
+        "modid": "galosphere",
+        "type": "forge:mod_loaded"
+      }
     }
-  ]
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "spelunkery:rock_salt_block"
+  },
+  "result": "spelunkery:rock_salt_brick_wall",
+  "count": 1
 }
