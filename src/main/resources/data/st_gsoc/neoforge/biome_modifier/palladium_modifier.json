@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "galosphere"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "st_gsoc:ore_palladium_large",
+    "st_gsoc:ore_palladium_small"
+  ],
+  "step": "underground_ores"
+}

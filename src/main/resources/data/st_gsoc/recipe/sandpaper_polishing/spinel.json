@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "caverns_and_chasms",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "id": "st_gsoc:rough_spinel"
+    }
+  ],
+  "results": [
+    {
+      "id": "caverns_and_chasms:spinel"
+    }
+  ]
+}

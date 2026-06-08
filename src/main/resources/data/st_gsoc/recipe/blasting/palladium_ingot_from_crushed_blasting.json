@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "galosphere",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "st_gsoc:crushed_raw_palladium"
+  },
+  "result": {
+    "id": "galosphere:palladium_ingot"
+  }
+}

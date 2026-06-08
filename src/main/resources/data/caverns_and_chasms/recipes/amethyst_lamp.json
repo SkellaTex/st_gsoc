@@ -1,10 +1,10 @@
 {
-  "conditions": [
+  "neoforge:conditions": [
     {
-      "type": "forge:not",
+      "type": "neoforge:not",
       "value": {
         "modid": "galosphere",
-        "type": "forge:mod_loaded"
+        "type": "neoforge:mod_loaded"
       }
     }
   ],
@@ -12,7 +12,7 @@
   "category": "building",
   "key": {
     "#": {
-      "tag": "forge:gems/amethyst"
+      "tag": "c:gems/amethyst"
     },
     "G": {
       "item": "minecraft:glowstone"
@@ -24,7 +24,7 @@
     " # "
   ],
   "result": {
-    "item": "caverns_and_chasms:amethyst_lamp"
-  },
-  "show_notification": true
+    "count": 1,
+    "id": "caverns_and_chasms:amethyst_lamp"
+  }
 }

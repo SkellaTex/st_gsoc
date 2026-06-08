@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "caverns_and_chasms",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:soul_silver_ore"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "count": 18,
+      "id": "spelunkery:raw_silver_nugget"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:soul_sand"
+    }
+  ]
+}

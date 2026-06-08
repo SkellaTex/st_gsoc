@@ -1,0 +1,46 @@
+modLoader="javafml"
+loaderVersion="*"
+license="MIT License"
+logoFile="pack.png"
+logoBlur=false
+
+[[mods]]
+modId="st_gsoc"
+displayName="GSOC Compat"
+version="3.0"
+description='''
+Compatibility patch for Galosphere, Spelunkery, Oreganized and Caverns & Chasms
+'''
+[[dependencies.st_gsoc]]
+modId="minecraft"
+versionRange="1.21.1"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.st_gsoc]]
+modId="caverns_and_chasms"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.st_gsoc]]
+modId="spelunkery"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.st_gsoc]]
+modId="galosphere"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.st_gsoc]]
+modId="oreganized"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+

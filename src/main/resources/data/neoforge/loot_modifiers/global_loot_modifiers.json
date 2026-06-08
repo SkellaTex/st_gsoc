@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "entries": [
+    "st_gsoc:andesite_copper_ore_caverns_and_chasms",
+    "st_gsoc:diorite_copper_ore_caverns_and_chasms",
+    "st_gsoc:granite_copper_ore_caverns_and_chasms",
+    "st_gsoc:tuff_copper_ore_caverns_and_chasms",
+    "st_gsoc:deepslate_tin_ore_spelunkery",
+    "st_gsoc:cassiterite_tin_ore_spelunkery",
+    "st_gsoc:deepslate_palladium_ore_spelunkery"
+  ]
+}

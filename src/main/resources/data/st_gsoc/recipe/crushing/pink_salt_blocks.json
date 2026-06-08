@@ -1,0 +1,27 @@
+{
+    "neoforge:conditions": [
+        {
+            "modid": "galosphere",
+            "type": "neoforge:mod_loaded"
+        }
+    ],
+    "type": "create:crushing",
+    "ingredients": [
+        {
+            "tag": "st_gsoc:pink_salt_blocks"
+        }
+    ],
+    "results": [
+        {
+            "id": "galosphere:pink_salt_shard",
+            "count": 2
+        },
+        {
+            "id": "galosphere:pink_salt_shard",
+            "chance": 0.5,
+            "count": 2
+        }
+    ],
+    "processingTime": 200
+}
+

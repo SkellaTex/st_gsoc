@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "galosphere",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "galosphere:pink_salt"
+    }
+  ],
+  "results": [
+    {
+      "id": "galosphere:rose_pink_salt"
+    }
+  ]
+}

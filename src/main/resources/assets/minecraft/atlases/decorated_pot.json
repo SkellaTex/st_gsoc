@@ -4,7 +4,6 @@
       "type": "blueprint:paletted_permutations",
       "palette_key": "clayworks:entity/decorated_pot_trim_palettes/trim_palette",
       "permutations": {
-        "oreganized_silver": "st_gsoc:entity/decorated_pot_trim_palettes/silver",
         "oreganized_lead": "st_gsoc:entity/decorated_pot_trim_palettes/lead",
         "oreganized_electrum": "st_gsoc:entity/decorated_pot_trim_palettes/electrum"
       },

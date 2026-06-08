@@ -1,75 +1,76 @@
 package net.skellatex.st_gsoc;
 
+import com.mojang.logging.LogUtils;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.server.packs.repository.Pack;
 import net.minecraft.server.packs.repository.PackSource;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.event.AddPackFindersEvent;
-import net.minecraftforge.event.server.ServerStartingEvent;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.fml.ModList;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.minecraftforge.forgespi.language.IModFileInfo;
-import net.minecraftforge.forgespi.locating.IModFile;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
+import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.event.AddPackFindersEvent;
+import net.neoforged.neoforge.event.server.ServerStartingEvent;
 import net.skellatex.st_gsoc.registry.ModBlocks;
 import net.skellatex.st_gsoc.registry.ModItems;
 import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
-// The value here should match an entry in the META-INF/mods.toml file
+
 @Mod(GSOC.MOD_ID)
 public class GSOC {
     public static final String MOD_ID = "st_gsoc";
-    public static final String NAME = "GSOC Compat";
-    public static final Logger LOGGER = LoggerFactory.getLogger(NAME);
+    public static final Logger LOGGER = LogUtils.getLogger();
 
     public static ResourceLocation asResource(String path) {
-        return new ResourceLocation(MOD_ID, path);
+        return ResourceLocation.fromNamespaceAndPath(MOD_ID, path);
     }
 
-    public GSOC() {
-        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
+    public GSOC(IEventBus modEventBus, ModContainer modContainer) {
+
+        modEventBus.addListener(this::commonSetup);
+        NeoForge.EVENT_BUS.register(this);
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
-        MinecraftForge.EVENT_BUS.register(this);
+
     }
 
+    private void commonSetup(final FMLCommonSetupEvent event) {
 
-    // You can use SubscribeEvent and let the Event Bus discover methods to call
+    }
+
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
 
     }
 
-    @Mod.EventBusSubscriber(modid = MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+    @EventBusSubscriber(modid = MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
     public static class ClientModEvents {
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {
 
         }
-
         @SubscribeEvent
-        public static void addPackFinders(AddPackFindersEvent event) {
+        public static void onAddPackFinders(AddPackFindersEvent event) {
             if (event.getPackType() == PackType.CLIENT_RESOURCES) {
-                IModFileInfo modFileInfo = ModList.get().getModFileById(GSOC.MOD_ID);
-                if (modFileInfo == null) {
-                    GSOC.LOGGER.error("Could not find GSOC mod file info; built-in resource packs will be missing!");
-                    return;
-                }
-                IModFile modFile = modFileInfo.getFile();
-                event.addRepositorySource(consumer -> {
-                    Pack pack = Pack.readMetaAndCreate(GSOC.asResource("gsoc_textures").toString(), Components.literal("GSOC Textures"), false, id -> new ModFilePackResources(id, modFile, "resourcepacks/gsoc_textures"), PackType.CLIENT_RESOURCES, Pack.Position.TOP, PackSource.BUILT_IN);
-                    if (pack != null) {
-                        consumer.accept(pack);
-                    }
-                });
+                registerBuiltinResourcePack(event, "gsoc_textures", "GSOC Textures", PackSource.BUILT_IN, false);
             }
+        }
+
+        private static void registerBuiltinResourcePack(AddPackFindersEvent event, String folder, String name, PackSource source, boolean alwaysActive) {
+            event.addPackFinders(
+                    asResource("resourcepacks/" + folder),
+                    PackType.CLIENT_RESOURCES,
+                    Component.literal(name),
+                    source,
+                    alwaysActive,
+                    Pack.Position.TOP);
         }
     }
 }

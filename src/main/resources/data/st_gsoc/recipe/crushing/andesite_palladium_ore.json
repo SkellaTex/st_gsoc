@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "galosphere",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "st_gsoc:andesite_palladium_ore"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "id": "st_gsoc:crushed_raw_palladium"
+    },
+    {
+      "chance": 0.75,
+      "id": "st_gsoc:crushed_raw_palladium"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:andesite"
+    }
+  ]
+}
