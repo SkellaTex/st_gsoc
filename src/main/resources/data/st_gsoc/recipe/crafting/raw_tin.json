@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "modid": "caverns_and_chasms",
-      "type": "forge:mod_loaded"
+      "type": "neoforge:mod_loaded"
     }
   ],
   "type": "minecraft:crafting_shaped",
@@ -17,7 +17,8 @@
     "EEE"
   ],
   "result": {
-    "id": "caverns_and_chasms:raw_tin"
+    "id": "caverns_and_chasms:raw_tin",
+    "count": 1
   },
   "show_notification": true
 }

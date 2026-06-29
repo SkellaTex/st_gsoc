@@ -1,24 +1,22 @@
 {
   "neoforge:conditions": [
     {
-      "modid": "caverns_and_chasms",
+      "modid": "galosphere",
       "type": "neoforge:mod_loaded"
     }
   ],
   "type": "create:crushing",
   "ingredients": [
     {
-      "item": "caverns_and_chasms:raw_silver_block"
+      "item": "galosphere:raw_palladium"
     }
   ],
   "processingTime": 400,
   "results": [
     {
-      "count": 9,
-      "id": "create:crushed_raw_silver"
+      "id": "st_gsoc:crushed_raw_palladium"
     },
     {
-      "count": 9,
       "chance": 0.75,
       "id": "create:experience_nugget"
     }

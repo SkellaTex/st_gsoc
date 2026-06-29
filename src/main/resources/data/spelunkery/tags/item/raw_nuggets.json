@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "st_gsoc:raw_tin_nugget",
+      "required": false
+    },
+    {
+      "id": "st_gsoc:raw_palladium_nugget",
+      "required": false
+    }
+  ]
+}

@@ -8,18 +8,18 @@
   "type": "create:crushing",
   "ingredients": [
     {
-      "item": "gsoc_patch:tuff_spinel_ore"
+      "item": "st_gsoc:tuff_spinel_ore"
     }
   ],
   "processingTime": 250,
   "results": [
     {
       "count": 3,
-      "id": "gsoc_patch:rough_spinel"
+      "id": "st_gsoc:rough_spinel"
     },
     {
       "chance": 0.75,
-      "id": "gsoc_patch:rough_spinel"
+      "id": "st_gsoc:rough_spinel"
     },
     {
       "chance": 0.75,

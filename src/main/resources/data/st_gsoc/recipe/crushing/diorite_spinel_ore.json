@@ -8,18 +8,18 @@
   "type": "create:crushing",
   "ingredients": [
     {
-      "item": "gsoc_patch:diorite_spinel_ore"
+      "item": "st_gsoc:diorite_spinel_ore"
     }
   ],
   "processingTime": 250,
   "results": [
     {
       "count": 2,
-      "id": "gsoc_patch:rough_spinel"
+      "id": "st_gsoc:rough_spinel"
     },
     {
       "chance": 0.75,
-      "id": "gsoc_patch:rough_spinel"
+      "id": "st_gsoc:rough_spinel"
     },
     {
       "chance": 0.75,

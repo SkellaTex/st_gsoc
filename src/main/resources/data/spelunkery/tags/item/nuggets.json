@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "st_gsoc:raw_tin_nugget",
+      "required": false
+    },
+    {
+      "id": "st_gsoc:raw_palladium_nugget",
+      "required": false
+    },
+    {
+      "id": "st_gsoc:rough_spinel_shard",
+      "required": false
+    },
+    {
+      "id": "st_gsoc:spinel_shard",
+      "required": false
+    }
+  ]
+}

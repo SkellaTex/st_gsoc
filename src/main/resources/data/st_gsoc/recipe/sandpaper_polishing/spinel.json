@@ -8,7 +8,7 @@
   "type": "create:sandpaper_polishing",
   "ingredients": [
     {
-      "id": "st_gsoc:rough_spinel"
+      "item": "st_gsoc:rough_spinel"
     }
   ],
   "results": [

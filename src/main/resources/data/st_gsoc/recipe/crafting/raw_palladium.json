@@ -17,7 +17,8 @@
     "EEE"
   ],
   "result": {
-    "item": "galosphere:raw_palladium"
+    "id": "galosphere:raw_palladium",
+    "count": 1
   },
   "show_notification": true
 }
